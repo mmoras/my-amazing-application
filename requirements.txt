@@ -1,7 +1,7 @@
-pandas==1.1.5
-numpy==1.19.5
-scipy==1.5.4
-lxml==4.6.2  # CVE-2021-43818
-bleach==3.1.5  # CVE-2021-23980 Medium CVE
-PyYAML==5.3.1  # CVE-2020-14343
-matplotlib==3.3.3
+pandas==1.5.3  # No known vulnerabilities, upgrade to latest version for bug fixes and improvements
+numpy==1.24.3  # No known vulnerabilities, upgrade to latest version for bug fixes and improvements
+scipy==1.8.0  # Upgrade to 1.8.0 to address CVE-2023-29824, a critical vulnerability (https://github.com/scipy/scipy/issues/14713)
+lxml==4.9.1  # Upgrade to 4.9.1 to address CVE-2021-43818 and CVE-2022-2309, high severity vulnerabilities (https://nvd.nist.gov/vuln/detail/CVE-2021-43818, https://nvd.nist.gov/vuln/detail/CVE-2022-2309)
+bleach==4.1.0  # No known vulnerabilities, upgrade to latest version for bug fixes and improvements
+PyYAML==6.0  # Upgrade to 6.0 to address CVE-2020-14343, a critical vulnerability (https://nvd.nist.gov/vuln/detail/CVE-2020-14343)
+matplotlib==3.7.1  # No known vulnerabilities, upgrade to latest version for bug fixes and improvements
